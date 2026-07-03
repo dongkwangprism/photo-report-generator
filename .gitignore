@@ -1,0 +1,5 @@
+photo_report_app/.venv/
+photo_report_app/__pycache__/
+photo_report_app/.pycache_tmp/
+photo_report_app/build/
+photo_report_app/dist/

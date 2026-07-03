@@ -1,0 +1,10 @@
+PySide6
+pdfplumber
+pandas
+pillow
+reportlab
+rapidfuzz
+pytesseract
+pdf2image
+openpyxl
+numpy
